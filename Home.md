@@ -3,7 +3,7 @@
 ## [Analyseren 🔍](https://github.com/Jason2426/connect-your-tribe-squad-page/wiki/Analyseren)
 > Lees hier onder andere welke informatie we hebben gekozen om uit de api te halen
 
-##
+## [Ontwerpen 🎨](https://github.com/Jason2426/connect-your-tribe-squad-page/wiki/Ontwerpen)
 
 ##
 
