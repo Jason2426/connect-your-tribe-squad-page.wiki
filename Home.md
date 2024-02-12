@@ -15,4 +15,6 @@
 
 ## Iteratie
 
+## Defintion of Done
+
 
