@@ -6,7 +6,7 @@
 ## [Ontwerpen 🎨](https://github.com/Jason2426/connect-your-tribe-squad-page/wiki/Ontwerpen)
 > Bekijk hier mijn ideeschetsen, breakdownschetsen en figmaa des!gns!!
 
-## [Bouwen ](https://github.com/Jason2426/connect-your-tribe-squad-page/wiki/Bouwen)
+## [Bouwen 🧱 ](https://github.com/Jason2426/connect-your-tribe-squad-page/wiki/Bouwen)
 > Lees hier hoe ik begonnen ben met het bouwen van de website onder andere Mobile First.
 
 ## Integreren
