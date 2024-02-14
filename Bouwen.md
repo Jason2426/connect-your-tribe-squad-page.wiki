@@ -8,7 +8,9 @@ Waar ik op moet en zal letten tijdens het bouwen van dit project is het geven va
 ## Mobile First 📱 
 OneColLayoutt
 
-## Custom mouse cursor 
+## Responsive maken 📱 💻 
+In de browser inspector waardes aanpassen
+
 
 ## Bronnen 🔗 
 
