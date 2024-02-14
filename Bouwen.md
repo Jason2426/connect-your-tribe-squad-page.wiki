@@ -5,11 +5,11 @@ Ik wil graag een aantal nieuwe technieken, animaties en nog meer leuke dingen zo
 
 Waar ik op moet en zal letten tijdens het bouwen van dit project is het geven van vaste waardes (widths, heights of paddings) aan elementen dit heb ik de vorige projecten alleen maar gedaan maar het is veel beter als ik dit niet doe of zo weinig mogelijk zodat de layout niet inflexibel word en ik veel breakpoints en styling moet toevoegen om de layout weer netjes te krijgen.  
 
-## Mobile First 📱 
-OneColLayoutt
+## Responsive Website 📱 💻 
+Aan de hand van de browser inspector heb ik de one col layout (Mobiel) als eerst gemaakt en dit is de laatste tijd een gewoonte geworden. Daarna heb ik het scherm steeds wat breder gemaakt in de browser inspector en styling toegevoegd wanneer nodig aan de hand van breakpoints met de ``` @media (min-width)``` query. Ik heb geprobeerd om zo weinig mogelijk vaste waardes zoals px's en em's te gebruiken in de plaats daarvan heb ik geprobeerd percentages als waarde te geven zodat de layout flexibel en toegankelijk zou blijven. 
 
-## Responsive maken 📱 💻 
-In de browser inspector waardes aanpassen
+
+##
 
 
 ## Bronnen 🔗 
