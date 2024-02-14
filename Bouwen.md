@@ -11,6 +11,9 @@ OneColLayoutt
 ## Custom mouse cursor 
 
 ## Bronnen 🔗 
+
+[Binding, Functions and Control Flow Article](https://studygroup.moralis.io/t/binding-functions-and-control-flow-reading-assignment/3069/2289)
+
 [Custom properties in JS ](https://heydonworks.com/article/offloading-javascript-with-custom-properties/)
 
 [CodePen - Scroll Driven Animation Example](https://codepen.io/argyleink/pen/RwvOmvY?editors=1100)
