@@ -18,6 +18,8 @@ OneColLayoutt
 
 [CodePen - Scroll Driven Animation Example](https://codepen.io/argyleink/pen/RwvOmvY?editors=1100)
 
+[Filter Rules ](https://docs.directus.io/reference/filter-rules.html)
+
 [CSS layers](https://css-tricks.com/css-cascade-layers/)
 
 
