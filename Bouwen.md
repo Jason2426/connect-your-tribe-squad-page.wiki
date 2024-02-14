@@ -10,3 +10,6 @@ Waar ik op moet en zal letten tijdens het bouwen van dit project is het geven va
 
 ## Mobile First 📱 
 OneColLayoutt
+
+## Bronnen 🔗 
+[Custom properties in JS ](https://heydonworks.com/article/offloading-javascript-with-custom-properties/)
