@@ -9,7 +9,20 @@ Waar ik op moet en zal letten tijdens het bouwen van dit project is het geven va
 Aan de hand van de browser inspector heb ik de one col layout (Mobiel) als eerst gemaakt en dit is de laatste tijd een gewoonte geworden. Daarna heb ik het scherm steeds wat breder gemaakt in de browser inspector en styling toegevoegd wanneer nodig aan de hand van breakpoints met de ``` @media (min-width)``` query. Ik heb geprobeerd om zo weinig mogelijk vaste waardes zoals px's en em's te gebruiken in de plaats daarvan heb ik geprobeerd percentages als waarde te geven zodat de layout flexibel en toegankelijk zou blijven. 
 
 
-##
+## Data squad ophalen
+
+```js
+/ Squad pagina
+// Haal alle personen uit de betreffende squad uit de WHOIS API op
+ 
+app.get('/squad', function (request, response) {
+ 
+    fetchJson('[https://fdnd.directus.app/items/person/'](https://fdnd.directus.app/items/person/%27)).then((apiData) => {
+      response.render('squad', {persons: apiData.data})
+    })
+ 
+})
+```
 
 
 ## Bronnen 🔗 
