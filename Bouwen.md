@@ -5,5 +5,8 @@ Ik wil graag een aantal nieuwe technieken, animaties en nog meer leuke dingen zo
 
 Waar ik op moet en zal letten tijdens het bouwen van dit project is het geven van vaste waardes (widths, heights of paddings) aan elementen dit heb ik de vorige projecten alleen maar gedaan maar het is veel beter als ik dit niet doe of zo weinig mogelijk zodat de layout niet inflexibel word en ik veel breakpoints en styling moet toevoegen om de layout weer netjes te krijgen.  
 
+## Custom mouse cursor 
+
+
 ## Mobile First 📱 
 OneColLayoutt
