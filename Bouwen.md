@@ -14,7 +14,7 @@ Aan de hand van de browser inspector heb ik de one col layout (Mobiel) als eerst
 
 ## Data squad ophalen en op het scherm laten zien
 
-Data ophalen, filteren op personen in squad 4 en sorteren op naam A-Z.
+Data ophalen, filter allen de mensen van squad 4 en sorteer op naam A-Z.
 
 ```js
 
