@@ -5,13 +5,19 @@ Ik wil graag een aantal nieuwe technieken, animaties en nog meer leuke dingen zo
 
 Waar ik op moet en zal letten tijdens het bouwen van dit project is het geven van vaste waardes (widths, heights of paddings) aan elementen dit heb ik de vorige projecten alleen maar gedaan maar het is veel beter als ik dit niet doe of zo weinig mogelijk zodat de layout niet inflexibel word en ik veel breakpoints & styling moet gaan toevoegen om de layout weer netjes te krijgen.  
 
+***
+
 ## Responsive Website 📱 💻 
 Aan de hand van de browser inspector heb ik de one col layout (Mobiel) als eerst gemaakt en dit is de laatste tijd een gewoonte geworden. Daarna heb ik het scherm steeds wat breder gemaakt in de browser inspector en styling toegevoegd wanneer nodig aan de hand van breakpoints met de ``` @media (min-width)``` query. Ik heb geprobeerd om zo weinig mogelijk vaste waardes zoals px's en em's te gebruiken in de plaats daarvan heb ik geprobeerd percentages als waarde te geven zodat de layout flexibel en toegankelijk zou blijven. 
 
+***
 
-## Data squad ophalen
+## Data squad ophalen en op het scherm laten zien
+
+Data ophalen, filteren op personen in squad 4 en sorteren op naam A-Z.
 
 ```js
+
 // Maak een GET route voor de index
 app.get('/', function (request, response) {
   // Haal alle personen uit de WHOIS API op
@@ -24,7 +30,25 @@ app.get('/', function (request, response) {
   })
 })
 ```
+Gefilterde en gesoorteerde data op het scherm laten zien
+```js
+ <section class="students">
+    <% persons.forEach(person=> { %>
+      <article class="student">
+        <img src="<% if (person.avatar) { %>
+                <%= person.avatar %>
+              <% } else { %>
+                /images/profile-img.jpeg
+          <% } %>" alt="Avatar of student" class="img-student">
+        <p>
+          <%= person.name %>
+        <p>
+      </article>
+    <% }) %>
+  </section>
+```
 
+***
 
 ## Bronnen 🔗 
 
