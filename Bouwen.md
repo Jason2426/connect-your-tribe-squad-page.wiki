@@ -12,15 +12,16 @@ Aan de hand van de browser inspector heb ik de one col layout (Mobiel) als eerst
 ## Data squad ophalen
 
 ```js
-/ Squad pagina
-// Haal alle personen uit de betreffende squad uit de WHOIS API op
- 
-app.get('/squad', function (request, response) {
- 
-    fetchJson('[https://fdnd.directus.app/items/person/'](https://fdnd.directus.app/items/person/%27)).then((apiData) => {
-      response.render('squad', {persons: apiData.data})
-    })
- 
+// Maak een GET route voor de index
+app.get('/', function (request, response) {
+  // Haal alle personen uit de WHOIS API op
+  fetchJson(apiUrl + '/person/?filter={"squad_id":"4"}&sort=name').then((apiData) => {
+    // apiData bevat gegevens van alle personen uit SQUAD 4 en gesorteerd op naam
+    // Je zou dat hier kunnen filteren, sorteren, of zelfs aanpassen, voordat je het doorgeeft aan de view
+
+    // Render index.ejs uit de views map en geef de opgehaalde data mee als variabele, genaamd persons
+    response.render('index', {persons: apiData.data, squads: squadData.data})
+  })
 })
 ```
 
