@@ -50,8 +50,41 @@ Gefilterde en gesoorteerde data op het scherm laten zien met EJS
 
 ***
 
-## Mijn eerste CSS Scroll Driven Animation 
+## CSS Scroll Driven Animation 
+Ik wilde voorgaande projecten deze nieuwe techniek al toepassen maar dat was mij toen helaas niet gelukt en dit project wel. Het is een simpele animatie zodat de tekst te voorschijn komt vanaf de linkerkant buiten het scherm, dit is natuurlijk niet de moeilijkste animatie om te maken maar ik vind het een goed begin. Ik begrijp het principe van Scroll Driven Animations nu veel beter als voorheen en hopelijk kan ik hier de volgende projecten meer vette dingen mee maken. 
 
+```css 
+
+    animation: slide-in linear both;
+    animation-timeline: view();
+    animation-range: 0% 50%;
+
+    @keyframes slide-in {
+
+    0% {
+        transform: translateX(-100%);
+        /* Start position outside of the screen on the left */
+        opacity: 0.1;
+    }
+    25% {
+        transform: translateX(-75%);
+        opacity: 0.25;
+    }
+    50% {
+        transform: translateX(-50%);
+        opacity: 0.5;
+    }
+    75% {
+        transform: translateX(-25%);
+        opacity: 0.5;
+    }
+    100% {
+        transform: translateX(0%);
+        opacity: 1;
+    }
+}
+
+```
 ## Bronnen 🔗 
 
 [Binding, Functions and Control Flow Article](https://studygroup.moralis.io/t/binding-functions-and-control-flow-reading-assignment/3069/2289)
