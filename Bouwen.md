@@ -30,7 +30,7 @@ app.get('/', function (request, response) {
   })
 })
 ```
-Gefilterde en gesoorteerde data op het scherm laten zien
+Gefilterde en gesoorteerde data op het scherm laten zien met EJS
 ```js
  <section class="students">
     <% persons.forEach(person=> { %>
