@@ -10,6 +10,7 @@
 > Lees hier hoe ik begonnen ben met het bouwen van de website onder andere Mobile First.
 
 ## [Testen :accessibility: ](https://github.com/Jason2426/connect-your-tribe-squad-page/wiki/Testing-da-proj)
+> Voldoet mijn website aan mn standaarden??
 
 ## Iteratie
 
