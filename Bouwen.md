@@ -50,6 +50,8 @@ Gefilterde en gesoorteerde data op het scherm laten zien met EJS
 
 ***
 
+## Mijn eerste CSS Scroll Driven Animation 
+
 ## Bronnen 🔗 
 
 [Binding, Functions and Control Flow Article](https://studygroup.moralis.io/t/binding-functions-and-control-flow-reading-assignment/3069/2289)
