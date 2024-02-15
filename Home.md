@@ -9,8 +9,6 @@
 ## [Bouwen 🧱 ](https://github.com/Jason2426/connect-your-tribe-squad-page/wiki/Bouwen)
 > Lees hier hoe ik begonnen ben met het bouwen van de website onder andere Mobile First.
 
-## Integreren
-
 ## Testen
 
 ## Iteratie
