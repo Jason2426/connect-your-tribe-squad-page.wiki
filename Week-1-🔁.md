@@ -10,7 +10,7 @@
 ## [Testen :accessibility: ](https://github.com/Jason2426/connect-your-tribe-squad-page/wiki/Testing-da-proj)
 > Voldoet mijn website aan mn standaarden??
 
-## [Workship Kill You darlings]()
+## [Workship Kill You darlings](https://github.com/Jason2426/connect-your-tribe-squad-page/wiki/Workshop-:-Kill-Your-Darlings)
 
 ## Defintion of Done ✅ 
 Deze opdracht is done als:
