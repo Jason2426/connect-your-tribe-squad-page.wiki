@@ -11,6 +11,9 @@
 > Voldoet mijn website aan mn standaarden??
 
 ## [Workship Kill You darlings](https://github.com/Jason2426/connect-your-tribe-squad-page/wiki/Workshop-:-Kill-Your-Darlings)
+> Lees hier hoe ik het ontwerp van andere analyseer en feedback geef.
+
+***
 
 ## Defintion of Done ✅ 
 Deze opdracht is done als:
