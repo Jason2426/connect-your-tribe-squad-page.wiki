@@ -10,6 +10,8 @@
 ## [Testen :accessibility: ](https://github.com/Jason2426/connect-your-tribe-squad-page/wiki/Testing-da-proj)
 > Voldoet mijn website aan mn standaarden??
 
+## [Workship Kill You darlings]()
+
 ## Defintion of Done ✅ 
 Deze opdracht is done als:
 - [x] Je hebt een website voor je squad ontworpen en gemaakt met Node en de WHOIS API
