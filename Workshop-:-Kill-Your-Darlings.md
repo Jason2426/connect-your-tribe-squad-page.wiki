@@ -1,4 +1,4 @@
-# Analyseren
+## Analyseren 🔍 
 Analyseeer het gemaakte werk van teamleden : 
 * Wat is mooi?
 * Wat werkt goed?
