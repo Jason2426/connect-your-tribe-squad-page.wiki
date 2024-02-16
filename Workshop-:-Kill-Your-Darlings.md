@@ -15,10 +15,10 @@ Mijn geschreven Github issues met daar de analyse van het ontwerp
 
 * Patrick : [Ontwerp Analyse Issue](https://github.com/Patrickkhr/connect-your-tribe-squad-page/issues/1)
 
-### Ontvangen closed issues
+### Ontvangen en closed issues
 
 * [Issue van Patrick](https://github.com/Jason2426/connect-your-tribe-squad-page/issues/1)
 
-* [Issue van Abeer](https://github.com/Jason2426/connect-your-tribe-squad-page/issues/1#issuecomment-1948304525)
+* [Issue van Abeer](https://github.com/Jason2426/connect-your-tribe-squad-page/issues/3)
 
 * [Issue van Lisa](https://github.com/Jason2426/connect-your-tribe-squad-page/issues/2)
