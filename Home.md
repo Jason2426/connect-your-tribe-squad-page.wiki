@@ -1,5 +1,11 @@
 > Ontwerp en maak met een team een website voor je squad met Node en data uit de [whois.fdnd.nl](https://whois.fdnd.nl/) API.
 
+# Week 1 🔁 
+
+# Week 2 🔁 
+
+# Week 3 🔁 
+
 
 
 
