@@ -11,5 +11,3 @@ app.use(express.urlencoded({extended: true}))
 3. {extended: true} is een optie die wordt doorgegeven aan de express.urlencoded()-middleware. Wanneer extended is ingesteld op true, kunnen waarden van elk type worden doorgegeven. Wanneer het is ingesteld op false, kunnen de waarden alleen strings of arrays zijn.
 
 Samengevat, deze regel code stelt middleware in je Express.js-toepassing op om binnenkomende URL-gecodeerde formuliergegevens te parseren en deze toegankelijk te maken via req.body. De optie extended: true maakt het mogelijk om complexe objecten als waarden te parseren.
-
-## POST Data
