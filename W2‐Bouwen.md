@@ -1,8 +1,8 @@
-### Squadpage 2.0 
+## Squadpage 2.0 
 
 Het begin van de week was erg vaag en werken in squads is nog steeds niet makkelijk als niemand het voortouw of initiatief neemt. Voor de vakantie hadden we besloten verder te bouwen op het idee van Lisa en aan het begin van deze week wisten we nou niet hoe we hieraan moesten beginnen want Lisa had al een groot deel van de website gebouwd maar nog niet responsive.
 
-### POST Data opdracht 
+## POST Data opdracht 
 
 ```ejs
           <form method="POST" action="/<%=person.id %>">
