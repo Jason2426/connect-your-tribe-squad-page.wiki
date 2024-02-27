@@ -1,5 +1,6 @@
-Voor de vakantie hadden we als squad besloten om verder te gaan met de website van Lisa, ze had een museum geinspireerde squadpage gemaakt die iedereen uit de squad mooi en creatief vond. 
+Voor de vakantie hadden we als squad besloten om verder te gaan met de website en het ontwerp van Lisa, ze had een museum geinspireerde squadpage gemaakt die iedereen uit de squad het mooiste en meest creative vond. 
 
+In de analyseerfase hebben we besloten om verder te bouwen op de HTML&CSS die Lisa voor de vakantie al had en daar de nieuwe functies te implementeren zoals de zoekfunctie en de like button.
 
 ***
 
