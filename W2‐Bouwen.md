@@ -1,6 +1,6 @@
 ## Squadpage 2.0 
 
-Het begin van de week was erg vaag en werken in squads is nog steeds niet makkelijk als niemand het voortouw of initiatief neemt. Voor de vakantie hadden we besloten verder te bouwen op het idee van Lisa en aan het begin van deze week wisten we nou niet hoe we hieraan moesten beginnen want Lisa had al een groot deel van de website gebouwd maar nog niet responsive.
+Het begin van de week was erg vaag voor mij zoals ik al zei en werken in squads is nog steeds niet makkelijk als niemand het voortouw of initiatief wilt nemen. Dus zijn we verder gegaan met de HTML&CSS die Lisa voor de vakantie al had geschreven en zijn we begonnen met het implementeren van een zoekfunctie en het maken van een like button knop aan de hand van EJS met een post method.
 
 ***
 
