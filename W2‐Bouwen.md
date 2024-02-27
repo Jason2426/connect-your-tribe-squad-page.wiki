@@ -18,6 +18,8 @@ Samengevat, deze regel code stelt middleware in je Express.js-toepassing op om b
 
 ## POST Data opdracht 
 
+Voor de POST Data opdracht hebben we als squad gekozen om een like button te maken
+
 ```ejs
           <form method="POST" action="/<%=person.id %>">
               <% if (person.custom.like) { %> <button type="submit" name="action" value="unliked">
