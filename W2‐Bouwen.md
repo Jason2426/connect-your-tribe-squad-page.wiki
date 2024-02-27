@@ -18,7 +18,7 @@ Samengevat, deze regel code stelt middleware in je Express.js-toepassing op om b
 
 ## POST Data opdracht 
 
-Voor de POST Data opdracht hebben we als squad gekozen om een like button te maken, de door mij geschreven code is hieronder te zien. De reden dat ik een form gebruik is omdat er gebruikersdata verzameld moet worden en een form maakt dit mogelijk! Daarnaast moeten we ook weten welk squadlid de gebruiker heeft geliked dus sturen we de ID ook mee van de geklikte squadlid. Daarna heb ik een if statement geschreven om het lege hartje als SVG op het scherm te krijgen en als er op geklikt word komt het gevulde hartje te voorschijn. Het hartje staat tussen een button element omdat er op gelikt moet kunnen worden met een type submit zodat de data word gePOST, de naam action en de waarde unliked of liked.
+Voor de POST Data opdracht hebben we als squad gekozen om een like button te maken, de door mij geschreven code is hieronder te zien. De reden dat ik een form gebruik is omdat er gebruikersdata verzameld moet worden en een form maakt dit mogelijk! Daarnaast moeten we ook weten welk squadlid de gebruiker heeft geliked dus sturen we de ID ook mee van de geklikte squadlid. Daarna heb ik een if statement geschreven om het lege hartje als SVG op het scherm te krijgen en als er op geklikt word komt het gevulde hartje te voorschijn. Het hartje staat tussen een button element omdat er op geklikt moet kunnen worden. De button heeft een type submit zodat er iets (data) verstuurd kan worden, de naam en value zijn aan elkaar verbonden als de formdata is verstuurd.
 
 ```ejs
           <form method="POST" action="/<%=person.id %>">
