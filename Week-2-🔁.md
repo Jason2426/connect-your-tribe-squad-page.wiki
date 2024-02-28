@@ -6,3 +6,5 @@
 
 ## [Bouwen 🏗️ ](https://github.com/Jason2426/connect-your-tribe-squad-page/wiki/W2%E2%80%90Bouwen)
 > Lees hier hoe we verder zijn gaan bouwen aan de gezamenlijke squadpage
+
+## [Workshop Convergeren](https://github.com/Jason2426/connect-your-tribe-squad-page/wiki/Workshop-:-Convergeren)
