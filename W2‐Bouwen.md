@@ -32,6 +32,7 @@ Middleware functies in EJS (Embedded JavaScript) zijn stukjes code die tussen he
 
 Voor de POST Data opdracht hebben we als squad gekozen om een like button te maken, de door mij geschreven code is hieronder te zien. De reden dat ik een form gebruik is omdat er gebruikersdata verzameld moet worden en een form maakt dit mogelijk! Daarnaast moeten we ook weten welk squadlid de gebruiker heeft geliked dus sturen we de ID ook mee van de geklikte squadlid. Daarna heb ik een if statement geschreven om het lege hartje als SVG op het scherm te krijgen en als er op geklikt word komt het gevulde hartje te voorschijn. Het hartje staat tussen een button element omdat er op geklikt moet kunnen worden. De button heeft een type submit zodat er iets (data) verstuurd kan worden, de naam en value zijn aan elkaar verbonden als de formdata is verstuurd.
 
+> EJS in HTML
 ```ejs
           <form method="POST" action="/<%=person.id %>">
               <% if (person.custom.like) { %> <button type="submit" name="action" value="unliked">
@@ -54,10 +55,7 @@ Voor de POST Data opdracht hebben we als squad gekozen om een like button te mak
 
 
 ```
-
-***
-
-## Code in Server JS
+> De Javascript code voor de like-unlike functie
 
 ```js 
 
