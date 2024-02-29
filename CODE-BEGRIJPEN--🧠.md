@@ -1,7 +1,7 @@
 
 # Standaard EJS code, methods en requests
 
-Hieronder een paar standaard code, methods en complexere regels EJS met uitleg om een groter deel van de code te begrijpen.
+Hieronder een paar EJS requests, methods en wat standaard regels EJS met uitleg om een groter deel van de code te begrijpen.
 
 ## GET and POST requests
 GET requests worden gebruikt voor het ophalen van gegevens van de server, terwijl POST requests worden gebruikt voor het verzenden van gegevens naar de server voor verwerking of opslag.
