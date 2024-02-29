@@ -1,1 +1,1 @@
-Code begrijpen lil ahh dude
+Code is leuk om te lezen en schrijven maar begrijp je het ook echt? Als je de code kunt uitleggen dan begrijp je het pas.
