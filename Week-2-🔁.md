@@ -10,4 +10,5 @@
 ## [Workshop Convergeren](https://github.com/Jason2426/connect-your-tribe-squad-page/wiki/Workshop-:-Convergeren)
 > Analyseer het gemaakte werk van andere squads
 
-## 
+## [EJS code begrijpen](https://github.com/Jason2426/connect-your-tribe-squad-page/wiki/CODE-BEGRIJPEN--%F0%9F%A7%A0)
+> Kom hier terug als je even vergeten bent wat bepaalde regels code precies doen.
