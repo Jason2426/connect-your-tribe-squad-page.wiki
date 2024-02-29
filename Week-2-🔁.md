@@ -9,3 +9,5 @@
 
 ## [Workshop Convergeren](https://github.com/Jason2426/connect-your-tribe-squad-page/wiki/Workshop-:-Convergeren)
 > Analyseer het gemaakte werk van andere squads
+
+## 
