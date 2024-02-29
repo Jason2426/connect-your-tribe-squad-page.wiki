@@ -1,2 +1,2 @@
-## Skipped 
+## Skipped ⏩ 
 Voor dit project heb ik het testen even overgeslagen maar het testen zal ik niet overslaan als het een opdracht is voor een echte opdrachtgever. Ik wilde voor deze sprint gewoon even wat leuks maken en niet teveel letten op de toegankelijkheid ervan. Bij opdrachten voor opdrachtgevers zal ik meerdere tests blijven uitvoeren onder andere de CCA analyzer test, W3C HTML validator test en een Lighthouse test. Daarnaast heb ik ook door dat het toevoegen van alt tekst niet handig is als je geen goede beschrijving over bijvoorbeeld een foto kunt geven. Beter niks dan een slechte alt tekst!!!
