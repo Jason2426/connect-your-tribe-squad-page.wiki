@@ -18,13 +18,18 @@ De regel hieronder spreekt voor zich, je verteld de server om voor stylesheets, 
 app.use(express.static('public'))
 ```
 
+***
+
 De regel hieronder zegt dat wanneer iemand naar de hoofdpagina van de website gaat (de '/' betekent de hoofdpagina), de server een specifieke actie moet uitvoeren. De actie die moet worden uitgevoerd wordt beschreven in de functie die als tweede argument (parameter) wordt doorgegeven. Deze actie kan van alles zijn, zoals het tonen van een webpagina, het verwerken van gegevens of het uitvoeren van andere taken op de server.
 
 ```js
 // Maak een GET route voor de index
 app.get('/', function (request, response) {
 ```
-De regel hieronder vertelt de server wat te doen als er een verzoek binnenkomt op een specifieke URL, waarbij ":id" staat voor een uniek identificatienummer. Het gaat om een POST-verzoek, wat betekent dat het wordt gebruikt om informatie vanuit een formulier naar de server te sturen. Dus wanneer een gebruiker op een knop "like" of "unlike" klikt voor een bepaald item met een bepaald ID, zal deze regel vertellen aan de server om de juiste actie uit te voeren, zoals het bijwerken van de "like" of "unlike" status van dat item.
+
+***
+
+De regel hieronder vertelt de server wat te doen als er een verzoek binnenkomt op een specifieke URL, waarbij ":id" staat voor een uniek identificatienummer. Het gaat om een POST-request, wat betekent dat het wordt gebruikt om informatie vanuit een formulier naar de server te sturen. Dus wanneer een gebruiker op een knop "like" of "unlike" klikt voor een bepaald item met een bepaald ID, zal deze regel vertellen aan de server om de juiste actie uit te voeren, zoals het bijwerken van de "like" of "unlike" status van dat item.
 
 ```js
 //Post als er een verzoek binnekomt op een specifieke URL.
