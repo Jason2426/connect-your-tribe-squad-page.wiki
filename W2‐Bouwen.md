@@ -22,6 +22,12 @@ Samengevat, deze regel code stelt middleware in je Express.js-toepassing op om b
 
 ***
 
+## Wat zijn middelware functies? 
+
+Middleware functies in EJS (Embedded JavaScript) zijn stukjes code die tussen het verzoek van een client en de uiteindelijke verwerking door de server worden uitgevoerd. Ze worden gebruikt om verschillende taken uit te voeren, zoals het manipuleren van gegevens, authenticatie controleren, of het aanpassen van het verzoek voordat het naar de route-handler gaat.
+
+***
+
 ## POST Data opdracht 
 
 Voor de POST Data opdracht hebben we als squad gekozen om een like button te maken, de door mij geschreven code is hieronder te zien. De reden dat ik een form gebruik is omdat er gebruikersdata verzameld moet worden en een form maakt dit mogelijk! Daarnaast moeten we ook weten welk squadlid de gebruiker heeft geliked dus sturen we de ID ook mee van de geklikte squadlid. Daarna heb ik een if statement geschreven om het lege hartje als SVG op het scherm te krijgen en als er op geklikt word komt het gevulde hartje te voorschijn. Het hartje staat tussen een button element omdat er op geklikt moet kunnen worden. De button heeft een type submit zodat er iets (data) verstuurd kan worden, de naam en value zijn aan elkaar verbonden als de formdata is verstuurd.
@@ -55,37 +61,35 @@ Voor de POST Data opdracht hebben we als squad gekozen om een like button te mak
 
 ```js 
 
-//Als we-vanuit de browser een POST doen op de detailpagina van een persoon 
-app-post('/detail/:id/like-or-unlike', function (request, response) {
-
-// STAP 1: Haal de huidige gegevens voor deze persoon op, uit de WHOIS API
-fetchJson ('[https://fdnd.directus.app/items/person/'](https://fdnd.directus.app/items/person/%27).+-request.params.id).then ((apiResponse) =>{
-// Het custom field is-een String, dus-die moeten we-eerst omzetten (=-parsen) // naar een Object, zodat we-er mee kunnen werken
-try {
-apiResponse.data.custom-=JSON.parse(apiResponse.data.custom)
-} catch(e) {
-apiResponse.data.custom =1}
-｝
-//  STAP 2: Voeg de like toe-aan het custom object..
-if (request.body,action-='liked').{
-apiResponse.data.custom.like = true
-｝else｛
-apiResponse.data.custom.like = false
-}
-//STAP•3:Overschrijf het custom field voor deze persoon
- fetchJon('[https://fdnd.directus.app/items/person/'](https://fdnd.directus.app/items/person/%27).+request.params.id,<
- method: 'PATCH',
- body:JSON.stringify({
-... custom:apiResponse.data.custom
-3),
- headers: {
-.. 'Content-type': 'application/json; charset=UTF-8'
-｝
-}).then ( (patchResponse) =>{
-//Redirect naar de persoon pagina
- response.redirect(303, '/detail/'.+request.params.id)
+app.post('/:id/like-or-unlike', function (request, response) {
+  // STAP 1: Haal de huidige gegevens voor deze persoon op, uit de WHOIS API
+  fetchJson('https://fdnd.directus.app/items/person/' + request.params.id).then((apiResponse) => { // Het custom field is een String, dus die moeten we eerst omzetten (= parsen)
+    // naar een Object, zodat we er mee kunnen werken
+    try {
+      apiResponse.data.custom = JSON.parse(apiResponse.data.custom)
+    } catch (e) {
+      apiResponse.data.custom = {}
+    }
+    // STAP 2: Voeg de like toe aan het custom object..
+    if (request.body.action == 'liked') {
+      apiResponse.data.custom.like = true
+    } else {
+      apiResponse.data.custom.like = false
+    }
+    // STAP 3: Overschrijf het custom field voor deze persoon
+    fetchJson('https://fdnd.directus.app/items/person/' + request.params.id, {
+      method: 'PATCH',
+      body: JSON.stringify({
+        custom: apiResponse.data.custom
+      }),
+      headers: {
+        'Content-type': 'application/json; charset=UTF-8'
+      }
+    }).then((patchResponse) => {
+      // Redirect naar de persoon pagina
+      response.redirect(303, '/#members')
+    })
   })
- })
 })
 
 ```
