@@ -12,7 +12,7 @@ Elke route is als een wegwijzer die vertelt wat er moet gebeuren wanneer iemand 
 
 ***
 
-De regel hieronder spreekt voor zich, je verteld de server voor stylesheets en andere assets om de resources in de public folder te gebruiken.
+De regel hieronder spreekt voor zich, je verteld de server om voor stylesheets, assets en resources de public folder te gebruiken.
 ```js 
 // Gebruik de map 'public' voor statische resources, zoals stylesheets, afbeeldingen en client-side JavaScript
 app.use(express.static('public'))
@@ -23,5 +23,11 @@ De regel hieronder zegt dat wanneer iemand naar de hoofdpagina van de website ga
 ```js
 // Maak een GET route voor de index
 app.get('/', function (request, response) {
+```
+De regel hieronder vertelt de server wat te doen als er een verzoek binnenkomt op een specifieke URL, waarbij ":id" staat voor een uniek identificatienummer. Het gaat om een POST-verzoek, wat betekent dat het wordt gebruikt om informatie vanuit een formulier naar de server te sturen. Dus wanneer een gebruiker op een knop "like" of "unlike" klikt voor een bepaald item met een bepaald ID, zal deze regel vertellen aan de server om de juiste actie uit te voeren, zoals het bijwerken van de "like" of "unlike" status van dat item.
+
+```js
+//Post als er een verzoek binnekomt op een specifieke URL.
+app.post('/:id/like-or-unlike', function (request, response) {
 ```
 
