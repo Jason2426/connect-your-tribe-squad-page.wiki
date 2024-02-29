@@ -8,3 +8,4 @@
 > Lees hier hoe we verder zijn gaan bouwen aan de gezamenlijke squadpage
 
 ## [Workshop Convergeren](https://github.com/Jason2426/connect-your-tribe-squad-page/wiki/Workshop-:-Convergeren)
+> Analyseer het gemaakte werk van andere squads
