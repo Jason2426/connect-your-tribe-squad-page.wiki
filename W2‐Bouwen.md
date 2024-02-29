@@ -1,6 +1,6 @@
 ## Squadpage 2.0 
 
-Het begin van de week was erg vaag voor mij zoals ik al zei en werken in squads is nog steeds niet makkelijk als niemand het voortouw of initiatief wilt nemen. Dus zijn we verder gegaan met de HTML&CSS die Lisa voor de vakantie al had geschreven en zijn we begonnen met het implementeren van een zoekfunctie en het maken van een like button knop aan de hand van EJS met een post method.
+Het begin van de week was nogmaals erg vaag voor mij zoals ik al zei en werken in squads is nog steeds niet iets wat ik leuk vind om te doen omdat iedereens motivatie anders en niet gelijk is. Maar we zijn dus verder gegaan met de HTML&CSS die Lisa voor de vakantie al had geschreven en zijn we begonnen met het implementeren van een zoekfunctie en het maken van een like button knop aan de hand van EJS met een post method. Abeer had voor haar eigen squadpage al een dynamisch werkende zoekfunctie gebouwd en die hebben we voor de gezamenlijke squadpage ook kunnen implementeren. 
 
 ***
 
