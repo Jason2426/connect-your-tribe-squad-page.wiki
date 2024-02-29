@@ -2,7 +2,7 @@
 
 ## 💡 
 
-Voor de squadpage wilde ik graag een minimalistisch en niet te druk ontwerp maken met een paar leuke animaties voor teksten. Waarom minimalistisch? Het is simpel, strak en kan er mooi uitzien. Daarnaast wilde ik niet een te gek ontwerp maken omdat we een nieuwe techniek zullen gaan toepassen en dat zal ook tijd gaan kosten. Ik wil graag dat er een paar interacties inzitten zoals scrollen om informatie te zien of bijvoorbeeld over een foto hoveren voor meer informatie zodat de gebruiker actief blijft. Zie hieronder mijn Idee en breakdownschetsen voor beide paginas.
+Voor de squadpage wilde ik graag een minimalistisch en niet te druk ontwerp maken met een paar leuke animaties voor teksten. Waarom minimalistisch? Het is simpel, strak en kan er mooi uitzien. Daarnaast wilde ik niet een te gek ontwerp maken omdat we ook Node en EJS gaan gebruiken en dat zal ook wat tijd kosten om dat te begrijpen. Zie hieronder mijn Idee en breakdownschetsen.
 
 ## IdeeSchetsen 💡  en Breakdownschetsen 🍳 
 > Homepage, idee schetsen voor de homepagina.
