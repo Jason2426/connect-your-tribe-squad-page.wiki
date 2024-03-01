@@ -25,4 +25,9 @@ De samenwerking was prima, voor ons gevoel hadden we niet heeel veel meer te doe
 
 ## Wat kan er beter? 
 
+## Roadmap schets
+[Live geret.pdf](https://github.com/Jason2426/connect-your-tribe-squad-page/files/14460525/Live.geret.pdf)
+
+
+
 
