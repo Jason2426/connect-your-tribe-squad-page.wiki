@@ -15,8 +15,7 @@ Ja dit doel hebben we gehaald iedereen weet nu hoe die een website moet bouwen o
 
 * Een vloeiende samenwerking, een werkende website met json ejs en node. Ook willen we graag leuke interacties toevoegen voor de gebruikerservaring. 
 
-De samenwerking was prima, voor ons gevoel hadden we niet heeel veel meer te doen want het design stond er al en was mooi. We hadden de taken misschien moeten opsplitsen in kleinere taken en die dan individueel verdelen zdoat iedereen altijd wat te doen zou hebben wat niet het geval was. De site werkt en de ontworpen functies ook zoals de zoekfunctie en de like / disklike button. 
-
+De samenwerking was prima, voor ons gevoel hadden we niet heeel veel meer te doen want het design stond er al en was mooi. We hadden de taken misschien moeten opsplitsen in kleinere taken en die dan individueel verdelen zdoat iedereen altijd wat te doen zou hebben wat niet het geval was. De site werkt en de ontworpen functies ook zoals de zoekfunctie en de like / disklike button. Op de website staan er ook een aantal leuke interacties voor de gebruikerservaring.
 
 ## Wat zouden we de volgende keer beter kunnen doen als team
 
