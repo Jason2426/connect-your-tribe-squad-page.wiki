@@ -17,22 +17,15 @@ Ja dit doel hebben we gehaald iedereen weet nu hoe die een website moet bouwen o
 
 De samenwerking was prima, voor ons gevoel hadden we niet heeel veel meer te doen want het design stond er al en was mooi. We hadden de taken misschien moeten opsplitsen in kleinere taken en die dan individueel verdelen zdoat iedereen altijd wat te doen zou hebben wat niet het geval was. De site werkt en de ontworpen functies ook zoals de zoekfunctie en de like / disklike button. Op de website staan er ook een aantal leuke interacties voor de gebruikerservaring.
 
-## Wat zouden we de volgende keer beter kunnen doen als team
-
 # Kampvuursessie ronde 2
 
 ## Wat zouden we de volgende keer beter willen doen als team?
 
-Taken konden misschien iets beter verdeeld worden.
+Taken beter opsplitsen onder iedereen en als er niet veel meer te doen is extra taken verzinnen voor bijvoorbeeld het bouwen, ontwerp en testen.
 
-## Ontvangen feedback teamleden
 ## Wat ging goed?
 
-Het ontwerp wat je hebt bedacht was super creatief,  ook ging het samenwerken goed.
-
-## Wat kan er beter?
-
-In het ontwerp kan je het uitdenken van bijvoorbeeld filters in het ontwerp was niet helemaal compleet, dat zou de volgende keer beter kunnen. Ook zou textvormgeving op een puntje na beter kunnen en heel misschien spelen met meer kleuren.
+Het bouwen van de functionaliteiten zoals de like en unlike button waren snel gemaakt. Ook met code die iedereen uit de squad begrijpt. 
 
 ## Roadmap schets
 [Live geret.pdf](https://github.com/Jason2426/connect-your-tribe-squad-page/files/14460525/Live.geret.pdf)
