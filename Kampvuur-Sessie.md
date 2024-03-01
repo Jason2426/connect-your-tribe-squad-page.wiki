@@ -21,9 +21,18 @@ De samenwerking was prima, voor ons gevoel hadden we niet heeel veel meer te doe
 
 # Kampvuursessie ronde 2
 
-## Wat ging goed? 
+## Wat zouden we de volgende keer beter willen doen als team?
 
-## Wat kan er beter? 
+Taken konden misschien iets beter verdeeld worden.
+
+## Ontvangen feedback teamleden
+## Wat ging goed?
+
+Het ontwerp wat je hebt bedacht was super creatief,  ook ging het samenwerken goed.
+
+## Wat kan er beter?
+
+In het ontwerp kan je het uitdenken van bijvoorbeeld filters in het ontwerp was niet helemaal compleet, dat zou de volgende keer beter kunnen. Ook zou textvormgeving op een puntje na beter kunnen en heel misschien spelen met meer kleuren.
 
 ## Roadmap schets
 [Live geret.pdf](https://github.com/Jason2426/connect-your-tribe-squad-page/files/14460525/Live.geret.pdf)
