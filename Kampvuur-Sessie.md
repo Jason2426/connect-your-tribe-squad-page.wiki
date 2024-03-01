@@ -28,6 +28,8 @@ Taken beter opsplitsen onder iedereen en als er niet veel meer te doen is extra 
 Het bouwen van de functionaliteiten zoals de like en unlike button waren snel gemaakt. Ook met code die iedereen uit de squad begrijpt. 
 
 ## Roadmap schets
+Ik vind het nog steeds lastig om het iteratief werken te documenteren wat it doe ik wel maar ben er vaak onbewust over. Het laten zien van iteratief werken is dus nog een puntje waar ik aan kan werken. Ik moet het eigenlijk gelijk documenteren als ik merk dat ik er mee bezig ben. 
+
 [Live geret.pdf](https://github.com/Jason2426/connect-your-tribe-squad-page/files/14460525/Live.geret.pdf)
 
 
