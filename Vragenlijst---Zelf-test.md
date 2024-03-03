@@ -9,7 +9,7 @@
 
 Ik kan uitleggen wat Node.js is en waarvoor het gebruikt wordt ✅ 
 
-Ik weet wat het doel van package.json is en heb hier aanpassingen ingemaakt ✔️ 
+Ik weet wat het doel van package.json is en heb hier aanpassingen ingemaakt ✅ 
 
 Ik heb met npm packages geïnstalleerd en gebruikt in het bestand server.js ✅ 
 
