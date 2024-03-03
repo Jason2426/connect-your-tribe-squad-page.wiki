@@ -47,9 +47,9 @@ Ik snap het verschil tussen HTTP_REQUESTS van het type GET, POST en PATCH ✔️
 
 Ik kan data uit een REST API filteren of sorteren ✅ 
 
-Ik weet wat .then doet in de functie voor het laden van data ✅ 
+Ik weet wat .then doet in de functie voor het laden van data ✔️ 
 
-Ik weet wat het doel is van een try/catch block en kan het gebruiken bij het parsen van JSON ✅ 
+Ik weet wat het doel is van een try/catch block en kan het gebruiken bij het parsen van JSON ✔️ 
 
 Ik kan met een formulier data naar de server POST-en en gebruiken bij het renderen van een pagina ✔️ 
 
