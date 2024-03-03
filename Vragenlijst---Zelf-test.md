@@ -5,7 +5,7 @@
 * ✔️ = 2 pt.
 * ✅ = 3 pt. 
 
-## De lijst 
+***
 
 Ik kan uitleggen wat Node.js is en waarvoor het gebruikt wordt ✅ 
 
