@@ -41,6 +41,7 @@ app.post('/:id/like-or-unlike', function (request, response) {
 ## Vragenlijst eigen antwoord / uitleg 
 
 **Ik kan uitleggen wat Node.js is en waarvoor het gebruikt wordt**
+
 Node.js is een omgeving die het mogelijk maakt om JavaScript code buiten de webbrowser uit te voeren, dus op servers. 
 
 **Ik weet wat het doel van package.json is en heb hier aanpassingen ingemaakt**
