@@ -40,47 +40,53 @@ app.post('/:id/like-or-unlike', function (request, response) {
 
 ## Vragenlijst eigen antwoord / uitleg 
 
-k kan uitleggen wat Node.js is en waarvoor het gebruikt wordt
+**Ik kan uitleggen wat Node.js is en waarvoor het gebruikt wordt**
+Node.js is een omgeving die het mogelijk maakt om JavaScript code buiten de webbrowser uit te voeren, dus op servers. 
 
-Ik weet wat het doel van package.json is en heb hier aanpassingen ingemaakt
+**Ik weet wat het doel van package.json is en heb hier aanpassingen ingemaakt**
 
-Ik heb met npm packages geïnstalleerd en gebruikt in het bestand server.js
+Het doel van het package.json-bestand in een Node.js-omgeving is om belangrijke projectinformatie, zoals naam, versie en afhankelijkheden (dependencies), te bevatten. Het helpt ontwikkelaars bij het beheren van externe modules die nodig zijn voor het project, evenals het automatiseren van taken zoals het starten van de server en het uitvoeren van tests.
 
-Ik kan met commando’s in de terminal een Node.js project stoppen en starten
+**Ik weet waarom ik mijn Node.js project regelmatig moet herstarten en kan dit uitleggen**
 
-Ik weet waarom ik mijn Node.js project regelmatig moet herstarten en kan dit uitleggen
+Kortom, het regelmatig herstarten van een Node.js-server helpt bij het voorkomen van geheugenlekken, het toepassen van wijzigingen in de code en afhankelijkheden, het verbeteren van de prestaties en het oplossen van problemen die zich kunnen voordoen tijdens de uitvoering van de server.
 
-Ik heb een strategie voor debuggen inNode.js
+**Ik kan uitleggen wat Express.js doet en waarom het nodig is om met Node.js een website te bouwen**
 
-Ik kan uitleggen wat Express.js doet en waarom het nodig is om met Node.js een website te bouwen
+Express.js is een framework voor NodeJS, wat betekent dat het een set van hulpmiddelen en functies biedt om het bouwen van webapplicaties in NodeJS makkelijker te maken. Nodig als je dynamische html paginas te maken. Het MOET niet dus je kan ook een node site bouwen zonder ejs. 
+Met EJS kun je opgehaalde info in de html laten zien <% >
 
-Ik weet wat routes zijn en kan zelf een nieuwe route aanmaken
+**Ik weet wat routes zijn en kan zelf een nieuwe route aanmaken**
 
-Ik weet wat request en response argumenten zijn in een functie voor het laden van data
+Met routes kun je de gebruiker doorverwijzen naar een andere pagina doormiddel van bijvoorbeeld een functie.
 
-Ik heb gebruik gemaakt van een request parameter om specifieke data te laden
+**Ik weet wat request en response argumenten zijn in een functie voor het laden van data**
 
-Ik kan uitleggen waarom de instelling express.urlencoded toegevoegd moet worden in het server.js file
+"request" ontvangt het verzoek van de client, terwijl "response" wordt gebruikt om een antwoord naar de client te sturen.
 
-Ik kan uitleggen wat EJS doet en waarom het nodig is om met Express.js een website te maken
+**Ik kan uitleggen waarom de instelling express.urlencoded toegevoegd moet worden in het server.js file**
 
-Ik weet hoe ik data naar EJS verstuur om dit te gebruiken bij het renderen van een pagina
+De optie extended: true maakt het mogelijk om complexe objecten als waarden te parseren.
 
-Ik heb een nieuwe route gemaakt en nieuwe data meegegeven aan een EJS file
+**Ik kan uitleggen wat EJS doet en waarom het nodig is om met Express.js een website te maken**
 
-Ik weet waar een foreach loop voor gebruikt wordt en pas het toe in een EJS file om HTML te renderen
+EJS is nodig om dynamische en interactieve webpagina's te maken in combinatie met Express.js, waardoor ontwikkelaars flexibel en efficiënt webapplicaties kunnen bouwen met Node.js.
 
-Ik kan in EJS een controle maken waarmee de avatar niet getoond wordt als deze niet in [whois.fdnd.nl](http://whois.fdnd.nl/) is ingevuld
+**Ik heb een strategie voor debuggen in EJS**
 
-Ik heb een strategie voor debuggen in EJS
+ejs.render(template, data, (err, html) => {
+  if (err) {
+    console.error(err);
+  } else {
+    console.log(html); // Gegenereerde HTML-output
+  }
+});
 
-Ik kan data fetchen uit een REST API
+**Ik snap het verschil tussen HTTP_REQUESTS van het type GET, POST en PATCH**
 
-Ik snap het verschil tussen HTTP_REQUESTS van het type GET, POST en PATCH
-
-Ik kan data uit een REST API filteren of sorteren
-
-Ik weet wat .then doet in de functie voor het laden van data
+GET: Gebruikt om gegevens van een server op te halen.
+POST: Gebruikt om gegevens naar een server te verzenden voor verwerking.
+PATCH: Gebruikt om gedeeltelijke updates van een bron op de server aan te vragen.
 
 Ik weet wat het doel is van een try/catch block en kan het gebruiken bij het parsen van JSON
 
