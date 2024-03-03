@@ -13,4 +13,4 @@
 ## [Code begrijpen 📘  ](https://github.com/Jason2426/connect-your-tribe-squad-page/wiki/CODE-BEGRIJPEN--%F0%9F%A7%A0)
 > Code begrijpen is essentieel om deze reden heb ik een pagina gemaakt met wat uitleg over EJS code.
 
-## [Vragenlijst / zelftest](https://github.com/Jason2426/connect-your-tribe-squad-page/wiki/Vragenlijst---Zelf-test)
+## [Vragenlijst / zelftest ❔](https://github.com/Jason2426/connect-your-tribe-squad-page/wiki/Vragenlijst---Zelf-test)
