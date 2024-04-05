@@ -7,7 +7,7 @@
 
 ***
 
-Ik kan uitleggen wat Node.js is en waarvoor het gebruikt wordt ✅ 
+Ik kan uitleggen wat Node.js is en waarvoor het gebruikt wordt ✔️ 
 
 Ik weet wat het doel van package.json is en heb hier aanpassingen ingemaakt ✅ 
 
@@ -17,9 +17,9 @@ Ik kan met commando’s in de terminal een Node.js project stoppen en starten �
 
 Ik weet waarom ik mijn Node.js project regelmatig moet herstarten en kan dit uitleggen ✅ 
 
-Ik heb een strategie voor debuggen inNode.js ✅ 
+Ik heb een strategie voor debuggen in Node.js ✔️ 
 
-Ik kan uitleggen wat Express.js doet en waarom het nodig is om met Node.js een website te bouwen ✅ 
+Ik kan uitleggen wat Express.js doet en waarom het nodig is om met Node.js een website te bouwen ✅  
 
 Ik weet wat routes zijn en kan zelf een nieuwe route aanmaken ✅ 
 
@@ -33,7 +33,7 @@ Ik kan uitleggen wat EJS doet en waarom het nodig is om met Express.js een websi
 
 Ik weet hoe ik data naar EJS verstuur om dit te gebruiken bij het renderen van een pagina ✔️ 
 
-Ik heb een nieuwe route gemaakt en nieuwe data meegegeven aan een EJS file ✅ 
+Ik heb een nieuwe route gemaakt en nieuwe data meegegeven aan een EJS file ✔️ 
 
 Ik weet waar een foreach loop voor gebruikt wordt en pas het toe in een EJS file om HTML te renderen ✅ 
 
